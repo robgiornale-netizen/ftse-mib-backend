@@ -7,7 +7,10 @@ Installazione:
     pip install flask flask-cors yfinance
 
 Avvio:
-    python app.py
+    python server.py
+
+Test (senza rete):
+    python -m unittest
 """
 
 import json
@@ -28,7 +31,7 @@ TITOLI = {
     "STLAM": {"name": "Stellantis NV",           "yf_ticker": "STLAM.MI", "category": "Automotive"},
     "RACE":  {"name": "Ferrari NV",              "yf_ticker": "RACE.MI",  "category": "Automotive"},
     "PRY":   {"name": "Prysmian SpA",            "yf_ticker": "PRY.MI",   "category": "Industriale"},
-    "BMED":  {"name": "Mediobanca SpA",          "yf_ticker": "BMED.MI",  "category": "Bancario"},
+    "BMED":  {"name": "Banca Mediolanum SpA",    "yf_ticker": "BMED.MI",  "category": "Bancario"},
     "G":     {"name": "Assicurazioni Generali",  "yf_ticker": "G.MI",     "category": "Assicurativo"},
     "LDO":   {"name": "Leonardo SpA",            "yf_ticker": "LDO.MI",   "category": "Difesa"},
     "STMMI": {"name": "STMicroelectronics",      "yf_ticker": "STMMI.MI", "category": "Tecnologia"},
